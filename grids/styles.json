@@ -1,0 +1,103 @@
+{
+ "chance": {
+  "grid": "snowp",
+  "name": "Chance of a white Christmas",
+  "units": "%",
+  "style": {
+   "method": "stretch",
+   "min": 0,
+   "max": 100,
+   "ramp": [
+    "#2f5fb0",
+    "#3b74c9",
+    "#4987d6",
+    "#589ae3",
+    "#6baced",
+    "#82bcf2",
+    "#9acbf8",
+    "#b3dafc",
+    "#cce7fd",
+    "#e6f4ff",
+    "#ffffff"
+   ],
+   "fade": [
+    0.5,
+    45
+   ],
+   "opacity": 0.97,
+   "landOnly": true
+  }
+ },
+ "mean": {
+  "grid": "tmean",
+  "name": "Average high on Christmas Day",
+  "units": "°C",
+  "style": {
+   "method": "stretch",
+   "min": 8,
+   "max": 44,
+   "ramp": [
+    "#2b2e4c",
+    "#332d4b",
+    "#4d2f44",
+    "#743a3a",
+    "#ab582f",
+    "#e08f2d",
+    "#f9a832",
+    "#fb692e",
+    "#e73035",
+    "#c4124f"
+   ],
+   "opacity": 1,
+   "landOnly": true
+  }
+ },
+ "snow26": {
+  "grid": "snow26",
+  "name": "Snow, 25 Dec 2026 (forecast)",
+  "units": "cm",
+  "style": {
+   "method": "stretch",
+   "min": 0,
+   "max": 30,
+   "ramp": [
+    "#7db6f0",
+    "#a6d3fb",
+    "#cfe6fd",
+    "#e6f4ff",
+    "#f4faff",
+    "#ffffff"
+   ],
+   "fade": [
+    1.5,
+    3.5
+   ],
+   "opacity": 0.97,
+   "landOnly": true
+  }
+ },
+ "t26": {
+  "grid": "t26",
+  "name": "High, 25 Dec 2026 (forecast)",
+  "units": "°C",
+  "style": {
+   "method": "stretch",
+   "min": 8,
+   "max": 44,
+   "ramp": [
+    "#2b2e4c",
+    "#332d4b",
+    "#4d2f44",
+    "#743a3a",
+    "#ab582f",
+    "#e08f2d",
+    "#f9a832",
+    "#fb692e",
+    "#e73035",
+    "#c4124f"
+   ],
+   "opacity": 1,
+   "landOnly": true
+  }
+ }
+}

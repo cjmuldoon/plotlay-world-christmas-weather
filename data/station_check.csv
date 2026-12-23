@@ -1,0 +1,9 @@
+city,station,id,years,first,last,station_white,era5_white,agree,station_pct,era5_pct
+New York,Central Park,USW00094728,80,1940,2025,11,15,70,14,19
+Minneapolis,airport,USW00014922,86,1940,2025,64,59,73,74,69
+Toronto,Pearson airport,CAN06158733,58,1955,2012,28,33,51,48,57
+Montreal,Trudeau airport,CAN07025250,58,1955,2012,45,48,49,78,83
+Oslo,Blindern,NOM00001492,86,1940,2025,50,67,69,58,78
+Stockholm,Observatory,SWM00002485,59,1940,2025,29,29,49,49,49
+Berlin,Potsdam,GM000003342,86,1940,2025,14,12,78,16,14
+Munich,Weihenstephan,GMM00010863,80,1940,2025,23,22,73,29,28
