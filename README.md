@@ -5,7 +5,7 @@ NOAA forecasts it. Made in [Plotlay](https://www.getplotlay.com/showcase/world-c
 
 - **New York** (Central Park) had an inch or more of snow on the ground on 11 of 80 Christmas Days: 14%.
   **Montreal**: 75%. **Oslo**: 58%. **London**: 1 of 86.
-- The hottest Christmas Day in the record is 48.5 °C, near Onslow in Western Australia in 2011. The coldest is
+- The hottest Christmas Day in the ERA5 record since 1940 is 48.5 °C, inland from Onslow in Western Australia in 2011. The coldest is
   −61.0 °C, in Yakutia, Siberia, in 1964.
 
 Open the [example in Plotlay](https://app.plotlay.io/?example=world-christmas-weather) (no account needed).
@@ -23,6 +23,7 @@ Open the [example in Plotlay](https://app.plotlay.io/?example=world-christmas-we
 | `data/city_years.csv` | 27 cities, every Christmas: snow depth, high and low from ERA5, and the station's snow depth where there is one |
 | `data/cities.csv` | One row a city: white Christmases, average high, the forecast |
 | `data/station_check.csv`, `threshold.json` | ERA5 against weather stations |
+| `data/countries.json` | Each city's country code, for the flags |
 | `data/numbers.json` | The headline numbers |
 | `python/world_christmas_weather.ipynb` | Works the city figures out again from `city_years.csv` |
 | `scripts/` | Reads ERA5, GEFS and the stations, and makes the tables and grids |
@@ -57,4 +58,5 @@ needs `land.png`, a grey land mask of the world from Natural Earth's 1:50m land.
   Commission nor ECMWF is responsible for any use made of it.
 - NOAA GEFS, public domain. Global Historical Climatology Network daily, NOAA NCEI.
 - Land and relief in the pictures: Natural Earth, public domain.
+- Flags in the pictures: circle-flags, HatScripts, MIT.
 - The grids and tables here are CC BY 4.0, crediting the sources above. The code is MIT.

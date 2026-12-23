@@ -844,5 +844,39 @@
   ],
   "fetched_utc": "2026-12-23T00:01Z"
  },
- "fc_nh_land_white_pct": 40.6
+ "fc_nh_land_white_pct": 40.6,
+ "second_model": {
+  "run": "2026-12-22T12:00:00Z",
+  "cities": {
+   "Rio de Janeiro": {
+    "ecmwf": 38.2,
+    "gefs": 37.5
+   },
+   "Cape Town": {
+    "ecmwf": 31.6,
+    "gefs": 33.2
+   },
+   "Moscow": {
+    "ecmwf": 0.4,
+    "gefs": 0.8
+   },
+   "London": {
+    "ecmwf": 13.5,
+    "gefs": 13.2
+   },
+   "Perth": {
+    "ecmwf": 34.6,
+    "gefs": 33.1
+   },
+   "Sydney": {
+    "ecmwf": 20.5,
+    "gefs": 18.9
+   },
+   "Oslo": {
+    "ecmwf": 4.0,
+    "gefs": 3.4
+   }
+  }
+ },
+ "fc_left_out": []
 }
