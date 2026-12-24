@@ -28,6 +28,10 @@ def latest():
         r -= 6 * H
     raise SystemExit('no whole GEFS run found')
 run = D.strptime(sys.argv[2], '%Y%m%d%H') if len(sys.argv) > 2 else latest(); print('GEFS run', run, flush=True)
+# the final must carry a forecast issued on the day asked for (refresh.sh: 24 December, UTC); checked before anything is read or changed
+need = os.environ.get('NEED_RUN')
+if need and run < D.strptime(need, '%Y-%m-%d') and os.environ.get('ALLOW_OLD') != '1':
+    raise SystemExit(f'STOPPED: the newest whole GEFS run is {run:%d %B %H}:00 UTC, older than {need}. Nothing was changed. Try again later, or set ALLOW_OLD=1 to go ahead with it.')
 fs = [f for f in range(0, 400, 3) if DAY - 12 * H <= run + f * H <= last]; hs = [int((run + f * H - DAY) / H) for f in fs]
 near = lambda s: np.array([hs[int(np.argmin([abs(h - (s + o)) for h in hs]))] for o in off])
 N12, N15 = near(12), near(15)

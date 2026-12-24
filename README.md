@@ -18,7 +18,7 @@ Open the [example in Plotlay](https://app.plotlay.io/?example=world-christmas-we
 |---|---|
 | `grids/christmas-snow-chance.tif` | The share of 86 Christmas Days with snow on the ground, per cent, 0.25 degree |
 | `grids/christmas-average-high.tif` | The average high on Christmas Day, °C |
-| `grids/forecast-snow-2026.tif`, `forecast-high-2026.tif` | Snow depth at midday (cm) and the high (°C) on 25 December 2026: the median of 31 GEFS runs issued 22 December 2026, 18:00 UTC |
+| `grids/forecast-snow-2026.tif`, `forecast-high-2026.tif` | Snow depth at midday (cm) and the high (°C) on 25 December 2026: the median of 31 GEFS runs issued 24 December 2026, 00:00 UTC |
 | `grids/styles.json` | The colours, ends and fade each map uses in Plotlay |
 | `data/city_years.csv` | 27 cities, every Christmas: snow depth, high and low from ERA5, and the station's snow depth where there is one |
 | `data/cities.csv` | One row a city: white Christmases, average high, the forecast |
@@ -44,6 +44,10 @@ Average highs are ERA5's.
 
 **The forecast.** NOAA runs its global model 31 times from slightly different starts. The maps and city figures are the median of
 the 31, as issued. They are NOAA's figures, not a forecast of ours. Check your national weather service on the day.
+
+**Which cities are called white this year.** A city gets the words "snow on the ground" only when most of NOAA's 31 runs and at least one
+independent model (ECMWF IFS, DWD ICON or Canada's GEM, read through Open-Meteo, CC BY 4.0) have 2.5 cm or more there. NOAA gives snow
+depth in whole centimetres, so one centimetre can change the count a lot. `scripts/snow_check.py`; the figures are `second_snow` in `data/numbers.json`.
 
 **No then and now.** ERA5's snow has steps in 1977 to 1980, 1991 to 1992 and 2003 to 2004, as new observations were fed in
 ([Urraca and Gobron, 2023](https://doi.org/10.5194/tc-17-1023-2023)), so a map of change would show those as well as the weather.
